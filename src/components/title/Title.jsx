@@ -12,7 +12,7 @@ const languages = [
 
 const titles = {
   uz: {
-    university: "Toşkent arxitektura-qurilish universiteti",
+    university: "Toşkent arxitektura-quriliş universiteti",
     lyceum: "qoşidagi akademik litsey",
     heading: "DIREKTOR BAYRAM TABRIGI",
     theme: "Rang rejimi",
