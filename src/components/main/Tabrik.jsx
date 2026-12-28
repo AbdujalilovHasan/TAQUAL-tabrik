@@ -27,7 +27,7 @@ const Tabrik = ({ language }) => {
 
         <div className="director-signature">
           <p>{content.director}</p>
-          <strong>Saidov Ğulom Odiloviç</strong>
+          <strong>Saidov Ğulom Odinayeviç</strong>
         </div>
       </article>
     </main>

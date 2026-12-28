@@ -39,14 +39,14 @@ button {
 .app.light {
   --page-bg: #f3f6fb;
   --header-bg: #ffffff;
-  --card-bg: #ffffff;
+  --card-bg: #8a0000;
   --card-border: #e1e8f0;
 
   --text-primary: #17243d;
   --text-secondary: #394b63;
   --text-muted: #718096;
 
-  --accent: #2463a6;
+  --accent: #81a3c9;
   --accent-hover: #164b86;
 
   --button-bg: #edf2f8;
