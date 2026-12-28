@@ -1,8 +1,4 @@
-import {
-  FaTelegramPlane,
-  FaInstagram,
-  FaFacebookF,
-} from "react-icons/fa";
+import { FaTelegramPlane, FaInstagram, FaFacebookF } from "react-icons/fa";
 
 import logo from "../../assets/images/logofooter.png";
 import "./Footer.css";
@@ -31,6 +27,8 @@ const Footer = ({ language }) => {
           <div className="social-links">
             <a
               href="https://t.me/taqu_al"
+              target="_blank"
+              rel="noopener noreferrer"
               aria-label="Telegram"
               className="social-icon telegram"
             >
@@ -45,11 +43,7 @@ const Footer = ({ language }) => {
               <FaInstagram />
             </a>
 
-            <a
-              href="#"
-              aria-label="Facebook"
-              className="social-icon facebook"
-            >
+            <a href="#" aria-label="Facebook" className="social-icon facebook">
               <FaFacebookF />
             </a>
           </div>
@@ -59,4 +53,4 @@ const Footer = ({ language }) => {
   );
 };
 
-export default Footer; 
+export default Footer;
