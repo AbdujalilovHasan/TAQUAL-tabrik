@@ -38,11 +38,11 @@ export const translations = {
         ]
       },
       {
-        title: "Hurmatli kafedra rahbarlari va böl imlar jamoasi!",
+        title: "Hurmatli kafedra rahbarlari va bölimlar jamoasi!",
         paragraphs: [
           "Ta’lim sifatini oşiriş, öquv jarayonini samarali taşkil etiş, zamonaviy yondaşuvlarni ta’lim amaliyotiga tatbiq etiş va yoş avlodning intellektual salohiyatini rivojlantiriş yölidagi taşabbuslaringiz hamda mehnatingiz alohida e’tirofga loyiq.",
-          "Ayniqsa, öquv jarayonining izçil va sifatli taşkil etilişida muhim örin tutadigan Öquv işlari böl imi jamoasiga, şuningdek, öquvçilarimizning ma’naviy kamoloti, ijtimoiy faolligi, taşabbuskorligi va yetakçilik qobiliyatlarini rivojlantiriş yölida samarali faoliyat olib borayotgan Yoşlar bilan işlaş böl imiga alohida minnatdorlik bildiraman.",
-          "Har bir böl im, har bir kafedra va har bir xodimning umumiy maqsad yölida birlaşib qilayotgan mehnati akademik litseyimiz taraqqiyotiga xizmat qilmoqda. Barçangizga kasbiy muvaffaqiyat, yangi taşabbuslar va mehnatingizning munosib e’tirofini tilayman."
+          "Ayniqsa, öquv jarayonining izçil va sifatli taşkil etilişida muhim örin tutadigan Öquv işlari bölimi jamoasiga, şuningdek, öquvçilarimizning ma’naviy kamoloti, ijtimoiy faolligi, taşabbuskorligi va yetakçilik qobiliyatlarini rivojlantiriş yölida samarali faoliyat olib borayotgan Yoşlar bilan işlaş bölimiga alohida minnatdorlik bildiraman.",
+          "Har bir bölim, har bir kafedra va har bir xodimning umumiy maqsad yölida birlaşib qilayotgan mehnati akademik litseyimiz taraqqiyotiga xizmat qilmoqda. Barçangizga kasbiy muvaffaqiyat, yangi taşabbuslar va mehnatingizning munosib e’tirofini tilayman."
         ]
       },
       {

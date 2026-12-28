@@ -30,7 +30,7 @@ const Footer = ({ language }) => {
 
           <div className="social-links">
             <a
-              href="#"
+              href="https://t.me/taqu_al"
               aria-label="Telegram"
               className="social-icon telegram"
             >
