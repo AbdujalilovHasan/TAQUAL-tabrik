@@ -1,0 +1,113 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Montserrat, "Arial";
+  transition: background 0.3s ease, color 0.3s ease;
+  background: linear-gradient(160deg, #0D111B 0%, #0C2054 100%);
+
+}
+
+button {
+  font-family: inherit;
+}
+
+
+.app.dark {
+  --text-primary: #f1f5f9;
+  --text-secondary: #c0ccdc;
+  --text-muted: #94a3b8;
+
+  --accent: #7db8ff;
+  --accent-hover: #a4ceff;
+
+  --button-bg: #1c3150;
+  --button-hover: #294568;
+
+  --shadow: 0 12px 40px rgba(0, 0, 0, 0.2);
+}
+
+
+.app.light {
+  --page-bg: #f3f6fb;
+  --header-bg: #ffffff;
+  --card-bg: #ffffff;
+  --card-border: #e1e8f0;
+
+  --text-primary: #17243d;
+  --text-secondary: #394b63;
+  --text-muted: #718096;
+
+  --accent: #2463a6;
+  --accent-hover: #164b86;
+
+  --button-bg: #edf2f8;
+  --button-hover: #dce7f4;
+
+  --shadow: 0 12px 40px rgba(30, 50, 80, 0.08);
+}
+
+.app {
+  background: var(--page-bg);
+  color: var(--text-primary);
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 18mm;
+  }
+
+  body,
+  .app {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+
+  .title-actions,
+  .site-footer {
+    display: none !important;
+  }
+
+  .title-header,
+  .tabrik-main,
+  .tabrik-card {
+    background: #ffffff !important;
+    color: #000000 !important;
+    box-shadow: none !important;
+    border: none !important;
+  }
+
+  .title-header {
+    padding: 0 0 20px !important;
+  }
+
+  .tabrik-main {
+    padding: 0 !important;
+    margin: 0 !important;
+    max-width: 100% !important;
+  }
+
+  .tabrik-card {
+    padding: 0 !important;
+  }
+
+  .tabrik-section {
+    break-inside: avoid;
+  }
+
+  .tabrik-section h3,
+  .tabrik-section p,
+  .tabrik-final,
+  .director-signature {
+    color: #000000 !important;
+  }
+}

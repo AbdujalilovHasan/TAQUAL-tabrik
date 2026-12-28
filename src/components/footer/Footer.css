@@ -1,0 +1,158 @@
+.site-footer {
+  background: linear-gradient(
+    180deg,
+    #102351 0%,
+    rgba(13, 17, 27, 0.5) 100%
+  );
+  width: 100%;
+  backdrop-filter: blur(4px);
+  padding: 45px 0;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.footer-inner {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.footer-brand {
+  display: flex;
+  align-items: center;
+}
+
+.footer-logo {
+  max-width: 480px;
+  width: 100%;
+  object-fit: contain;
+}
+
+.footer-social {
+  text-align: center;
+}
+
+.footer-social h3 {
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0 0 15px;
+}
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+/* SOCIAL ICONS */
+
+.social-icon {
+  color: #fff;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 23px;
+  text-decoration: none;
+  transition: transform 0.25s ease, color 0.3s ease,
+    background 0.3s ease;
+}
+
+.social-icon:hover {
+  transform: translateY(-4px);
+}
+
+.social-icon.telegram,
+.social-icon.facebook {
+  border-radius: 50%;
+  background: #fff;
+}
+
+.social-icon.telegram svg,
+.social-icon.facebook svg {
+  color: #0b1224;
+}
+
+.social-icon.instagram {
+  border: 2px solid #fff;
+  border-radius: 12px;
+}
+
+/* DARK THEME */
+
+.app.dark .site-footer {
+  background: linear-gradient(
+    180deg,
+    #102351 0%,
+    rgba(13, 17, 27, 0.5) 100%
+  );
+  color: #fff;
+}
+
+.app.dark .social-icon.telegram,
+.app.dark .social-icon.facebook {
+  background: #fff;
+}
+
+.app.dark .social-icon.telegram svg,
+.app.dark .social-icon.facebook svg {
+  color: #0b1224;
+}
+
+.app.dark .social-icon.instagram {
+  color: #fff;
+  border-color: #fff;
+}
+
+/* LIGHT THEME */
+
+.app.light .site-footer {
+  background: #2E416B;
+  color: #fff;
+}
+
+.app.light .social-icon.telegram,
+.app.light .social-icon.facebook {
+  background: #fff;
+}
+
+.app.light .social-icon.telegram svg,
+.app.light .social-icon.facebook svg {
+  color: #2E416B;
+}
+
+.app.light .social-icon.instagram {
+  color: #fff;
+  border-color: #fff;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .footer-inner {
+    flex-direction: column;
+    gap: 25px;
+  }
+
+  .footer-logo {
+    width: 385px;
+    height: 145px;
+  }
+}
+
+@media (max-width: 550px) {
+  .footer-inner {
+    flex-direction: column;
+    gap: 25px;
+  }
+
+  .footer-logo {
+    width: 380px;
+    height: 140px;
+  }
+}
