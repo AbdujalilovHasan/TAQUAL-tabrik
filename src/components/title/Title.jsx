@@ -14,7 +14,7 @@ const titles = {
   uz: {
     university: "Toşkent arxitektura-quriliş universiteti",
     lyceum: "qoşidagi akademik litsey",
-    heading: "DIREKTOR BAYRAM TABRIGI",
+    heading: "DIREKTORI BAYRAM TABRIGI",
     theme: "Rang rejimi",
     language: "Tilni almashtirish",
     print: "Chop etish",
