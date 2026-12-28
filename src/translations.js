@@ -56,6 +56,7 @@ export const translations = {
 
     final: "Yangi yilingiz muborak bölsin!",
     director: "Toşkent arxitektura-quriliş universiteti qoşidagi Akademik litsey direktori",
+    name: "Saidov Ğulom Odinayeviç",
     social: "Ijtimoiy tarmoqlar"
   },
 
@@ -115,6 +116,7 @@ export const translations = {
 
     final: "С Новым годом!",
     director: "Директор Академического лицея при Ташкентском архитектурно-строительном университете",
+    name: "Саидов Гулом Одинаевич",
     social: "Социальные сети"
   },
 
@@ -174,6 +176,7 @@ export const translations = {
 
     final: "Happy New Year!",
     director: "Director of the Academic Lyceum at Tashkent University of Architecture and Civil Engineering",
+    name: "Saidov Ğulom Odinayeviç",
     social: "Social Media"
   }
 };

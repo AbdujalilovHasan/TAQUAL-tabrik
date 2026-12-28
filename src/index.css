@@ -37,9 +37,9 @@ button {
 
 
 .app.light {
-  --page-bg: #f3f6fb;
+  --page-bg: #EDF3FF;
   --header-bg: #ffffff;
-  --card-bg: #8a0000;
+  --card-bg: #ebf3ff;
   --card-border: #e1e8f0;
 
   --text-primary: #17243d;
