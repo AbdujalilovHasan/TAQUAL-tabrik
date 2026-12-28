@@ -176,7 +176,7 @@ export const translations = {
 
     final: "Happy New Year!",
     director: "Director of the Academic Lyceum at Tashkent University of Architecture and Civil Engineering",
-    name: "Saidov Ğulom Odinayeviç",
+    name: "Saidov Ghulom Odinayevich",
     social: "Social Media"
   }
 };
