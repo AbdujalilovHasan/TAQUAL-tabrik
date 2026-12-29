@@ -1,7 +1,10 @@
 import { useEffect, useState } from "react";
+
 import Title from "./components/title/Title";
 import Tabrik from "./components/main/Tabrik";
 import Footer from "./components/footer/Footer";
+import Snowfall from "./components/snowfall/Snowfall";
+
 import "./index.css";
 
 function App() {
@@ -23,6 +26,8 @@ function App() {
 
   return (
     <div className={`app ${theme}`}>
+      <Snowfall theme={theme} />
+
       <Title
         theme={theme}
         setTheme={setTheme}
